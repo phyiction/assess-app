@@ -1,3 +1,5 @@
+import { describe, expect, it } from 'vitest';
+
 import spiritualGiftsData from './spiritual_gifts.json' with { type: 'json' };
 
 describe('spiritual_gifts.json', () => {

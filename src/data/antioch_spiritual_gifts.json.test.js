@@ -1,3 +1,5 @@
+import { describe, expect, it } from 'vitest';
+
 import assessmentData from './antioch_spiritual_gifts.json' with { type: 'json' };
 
 describe('antioch_spiritual_gifts.json', () => {
@@ -21,7 +23,6 @@ describe('antioch_spiritual_gifts.json', () => {
 
     it('has buckets with 6 values', () => {
       assessmentData.scoring.buckets.forEach((bucket, i) => {
-        console.log(bucket);
         expect(bucket.values).toHaveLength(6);
         bucket.values.forEach((val, j) => {
           switch (j) {

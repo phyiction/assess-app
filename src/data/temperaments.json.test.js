@@ -1,3 +1,5 @@
+import { describe, expect, it } from 'vitest';
+
 import temperamentsData from './temperaments.json' with { type: 'json' };
 
 describe('temperaments.json', () => {

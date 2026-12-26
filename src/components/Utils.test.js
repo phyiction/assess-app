@@ -1,3 +1,5 @@
+import { describe, expect, it } from 'vitest';
+
 import Utils from './Utils.js';
 
 describe('Utils', () => {

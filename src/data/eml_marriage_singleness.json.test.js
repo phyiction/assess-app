@@ -1,3 +1,5 @@
+import { describe, expect, it } from 'vitest';
+
 import emlMarriageSinglenessData from './eml_marriage_singleness.json' with { type: 'json' };
 
 describe('eml_marriage_singleness.json', () => {
