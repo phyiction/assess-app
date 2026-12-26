@@ -1,12 +1,13 @@
+import Container from 'react-bootstrap/Container';
+
 import { Link, useLoaderData } from 'react-router-dom';
 
-import Container from 'react-bootstrap/Container';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
 
 import Utils from '../components/Utils.js';
 
-export default function Root() {
+export default function Home() {
   const data = useLoaderData();
 
   function resetAssessmentData(aid) {
