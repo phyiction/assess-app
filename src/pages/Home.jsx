@@ -41,7 +41,7 @@ export default function Home() {
   });
 
   return (
-    <Container>
+    <Container as="main" className="my-4 flex-grow-1">
       <Row>
         <Col>
           <ul>{assessmentItems}</ul>
